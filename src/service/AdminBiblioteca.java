@@ -6,6 +6,7 @@ import exception.EmailInvalido;
 import model.Funcionario;
 import model.Livros;
 
+import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Map;
 import java.util.Set;
