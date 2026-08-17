@@ -36,4 +36,6 @@ public class Funcionario {
     public int hashCode() {
         return Objects.hash(id, email);
     }
+
+
 }
